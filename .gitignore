@@ -1,0 +1,9 @@
+.DS_Store
+graph/graph.json
+graph/cortex_ingest.jsonl
+__pycache__/
+*.pyc
+learn_davinci.txt
+
+# plaintext profile with PII — stays local, only the .age ciphertext is pushed
+test/profile/me.md

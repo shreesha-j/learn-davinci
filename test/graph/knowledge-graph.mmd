@@ -1,0 +1,49 @@
+graph LR
+  backtesting_basics["Backtesting Basics: Testing a Strategy on History"]
+  cs_fundamentals_for_quant["CS Fundamentals for Quant: The Gate You Must Pass"]
+  how_learning_works["How Learning Works"]
+  market_microstructure["Market Microstructure: How Trades Actually Happen"]
+  quant_dev_track_choice["Quant-Dev Track Choice: Python-Infra vs C++-HFT"]
+  quant_developer_path["Quant Developer: What It Is, and Your Path From Full-Stack"]
+  system_design_direct["System Design, Direct — HLD + LLD of a Real-Time Trading System"]
+  heap__order_book__scheduling["Heap ↔ Order Book ↔ OS Scheduling  *(Tier 1: auto cross-thread bridge)*"]
+  cpp_for_python_devs["cpp-for-python-devs"]:::planned
+  memory_and_the_brain["memory-and-the-brain"]:::planned
+  feynman_technique["feynman-technique"]:::planned
+  backtesting_basics --> cs_fundamentals_for_quant
+  backtesting_basics --> how_learning_works
+  backtesting_basics --> market_microstructure
+  backtesting_basics --> quant_dev_track_choice
+  backtesting_basics --> quant_developer_path
+  cs_fundamentals_for_quant --> backtesting_basics
+  cs_fundamentals_for_quant --> cpp_for_python_devs
+  cs_fundamentals_for_quant --> how_learning_works
+  cs_fundamentals_for_quant --> market_microstructure
+  cs_fundamentals_for_quant --> quant_dev_track_choice
+  cs_fundamentals_for_quant --> quant_developer_path
+  heap__order_book__scheduling --> cs_fundamentals_for_quant
+  heap__order_book__scheduling --> market_microstructure
+  how_learning_works --> feynman_technique
+  how_learning_works --> memory_and_the_brain
+  market_microstructure --> backtesting_basics
+  market_microstructure --> cs_fundamentals_for_quant
+  market_microstructure --> quant_dev_track_choice
+  market_microstructure --> quant_developer_path
+  quant_dev_track_choice --> backtesting_basics
+  quant_dev_track_choice --> cpp_for_python_devs
+  quant_dev_track_choice --> cs_fundamentals_for_quant
+  quant_dev_track_choice --> how_learning_works
+  quant_dev_track_choice --> quant_developer_path
+  quant_developer_path --> backtesting_basics
+  quant_developer_path --> cpp_for_python_devs
+  quant_developer_path --> cs_fundamentals_for_quant
+  quant_developer_path --> how_learning_works
+  quant_developer_path --> market_microstructure
+  quant_developer_path --> quant_dev_track_choice
+  system_design_direct --> backtesting_basics
+  system_design_direct --> cs_fundamentals_for_quant
+  system_design_direct --> heap__order_book__scheduling
+  system_design_direct --> market_microstructure
+  system_design_direct --> quant_dev_track_choice
+  system_design_direct --> quant_developer_path
+  classDef planned stroke-dasharray: 5 5,opacity:0.6;

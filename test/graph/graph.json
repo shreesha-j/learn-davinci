@@ -1,0 +1,282 @@
+{
+  "nodes": [
+    {
+      "id": "backtesting-basics",
+      "title": "Backtesting Basics: Testing a Strategy on History",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "cs-fundamentals-for-quant",
+      "title": "CS Fundamentals for Quant: The Gate You Must Pass",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "how-learning-works",
+      "title": "How Learning Works",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "market-microstructure",
+      "title": "Market Microstructure: How Trades Actually Happen",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "quant-dev-track-choice",
+      "title": "Quant-Dev Track Choice: Python-Infra vs C++-HFT",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "quant-developer-path",
+      "title": "Quant Developer: What It Is, and Your Path From Full-Stack",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "system-design-direct",
+      "title": "System Design, Direct \u2014 HLD + LLD of a Real-Time Trading System",
+      "kind": "topic",
+      "written": true
+    },
+    {
+      "id": "heap--order-book--scheduling",
+      "title": "Heap \u2194 Order Book \u2194 OS Scheduling  *(Tier 1: auto cross-thread bridge)*",
+      "kind": "bridge",
+      "written": true
+    },
+    {
+      "id": "cpp-for-python-devs",
+      "title": "cpp-for-python-devs",
+      "kind": "planned",
+      "written": false
+    },
+    {
+      "id": "memory-and-the-brain",
+      "title": "memory-and-the-brain",
+      "kind": "planned",
+      "written": false
+    },
+    {
+      "id": "feynman-technique",
+      "title": "feynman-technique",
+      "kind": "planned",
+      "written": false
+    }
+  ],
+  "edges": [
+    {
+      "from": "backtesting-basics",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "quant-developer-path"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "how-learning-works"
+    },
+    {
+      "from": "backtesting-basics",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "how-learning-works"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "quant-developer-path"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "how-learning-works"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "cs-fundamentals-for-quant",
+      "to": "cpp-for-python-devs"
+    },
+    {
+      "from": "how-learning-works",
+      "to": "memory-and-the-brain"
+    },
+    {
+      "from": "how-learning-works",
+      "to": "feynman-technique"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "quant-developer-path"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "market-microstructure",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "quant-dev-track-choice",
+      "to": "quant-developer-path"
+    },
+    {
+      "from": "quant-dev-track-choice",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "quant-dev-track-choice",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "quant-dev-track-choice",
+      "to": "cpp-for-python-devs"
+    },
+    {
+      "from": "quant-dev-track-choice",
+      "to": "how-learning-works"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "how-learning-works"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "cpp-for-python-devs"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "quant-developer-path",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "heap--order-book--scheduling"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "quant-dev-track-choice"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "heap--order-book--scheduling"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "backtesting-basics"
+    },
+    {
+      "from": "system-design-direct",
+      "to": "quant-developer-path"
+    },
+    {
+      "from": "heap--order-book--scheduling",
+      "to": "cs-fundamentals-for-quant"
+    },
+    {
+      "from": "heap--order-book--scheduling",
+      "to": "market-microstructure"
+    },
+    {
+      "from": "heap--order-book--scheduling",
+      "to": "market-microstructure"
+    }
+  ],
+  "stats": {
+    "topics": 7,
+    "bridges": 1,
+    "planned": 3,
+    "edges": 51
+  }
+}
