@@ -14,8 +14,9 @@ taught inline, never "read this then that").
 1. **`METHOD.md`** — the principles (Da Vinci + learning science + Direct Path). The *why*.
 2. **`AGENT.md`** — your full operating contract: every command + protocol. The *how*.
 3. **`QUALITY.md`** — the **mandatory output bar** you must hit, with gold examples in `test/` to copy.
-4. **`INTAKE.md`** — the onboarding questionnaire you run on `start`.
-5. **`templates/`** — the shapes you write into (topic, master-topic, connection, profile, roadmap).
+4. **`PERSONAS.md`** — the four teaching voices (tutor · recruiter · explainer · friend). Default: `friend`.
+5. **`INTAKE.md`** — the onboarding questionnaire you run on `start`.
+6. **`templates/`** — the shapes you write into (topic, master-topic, connection, profile, roadmap).
 
 > ⚠️ **Weaker model?** Read `QUALITY.md` twice. Match the depth/format of `test/` exactly. Going
 > slow and following the templates beats fast, shallow, generic output. Never degrade the bar.
@@ -33,11 +34,12 @@ Open `profile/me.md`:
 | `METHOD.md` | principles — read 1st |
 | `AGENT.md` | command contract — read 2nd |
 | `QUALITY.md` | the mandatory output standard + gold examples — read 3rd |
+| `PERSONAS.md` | four teaching voices: tutor · recruiter · explainer · friend |
 | `INTAKE.md` | onboarding questions |
 | `profile/me.md` | the user's life-state (drives everything) |
 | `roadmap.md` | the generated lifeline |
 | `index.md` | knowledge graph |
-| `progress.md` | parallel-thread save-state + cursors + heatmap |
+| `progress.md` | parallel-thread save-state + cursors + persona + heatmap |
 | `reviews.md` | spaced-repetition queue |
 | `mastery.md` | per-topic strength |
 | `projects.md` | build-to-learn milestones |

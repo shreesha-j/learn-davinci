@@ -23,6 +23,7 @@ deepen
 quiz me
 connect quantum entanglement and encryption
 map
+voice recruiter
 ```
 
 Or ask any plain question — it becomes a topic.
@@ -42,6 +43,11 @@ Or ask any plain question — it becomes a topic.
 - **Build-to-learn** — `projects.md` ties each thread to a flagship build (quant = a backtester) with shipped milestones.
 - **Targets your gaps** — `misconceptions.md` logs *your* wrong models and re-tests them harder until cleared.
 - **Daily plan** — `today` composes due reviews + your cursor + one new item into a 30-min block.
+- **Four personas** — `voice <name>` switches how the engine teaches. Same depth, different human:
+  - **friend** *(default)* — Da Vinci mode: explains your topic through a totally foreign domain first, then connects back. The "I never thought of it that way" feeling.
+  - **tutor** — Socratic: asks what you know before explaining, catches misconceptions, leaves you a micro-task.
+  - **recruiter** — Industry lens: resume signals, interview unlocks, red flags, market reality.
+  - **explainer** — Maximum clarity: one model, plain English, then precision. No jargon until grounded.
 - **Integrations** — Obsidian graph view, `tools/build_graph.py` (Mermaid/JSON export), `tools/ingest_cortex.py` (semantic search). See `SETUP.md`.
 - **Interview sim** — once a thread nears mastery, `interview` runs a mock panel from your own notes.
 
@@ -51,6 +57,7 @@ Or ask any plain question — it becomes a topic.
 learn_davinci/
   ENTRYPOINT.md    canonical doorway for ANY AI agent (read-order + file map)
   QUALITY.md       the mandatory output standard (match the test/ examples)
+  PERSONAS.md      four teaching voices: friend · tutor · recruiter · explainer
   CLAUDE.md / AGENTS.md / GEMINI.md / .cursorrules   per-tool auto-bootstraps
   START.md         new-here entry point for humans (say `start`)
   README.md        you are here
@@ -82,9 +89,9 @@ learn_davinci/
 
 `learn <topic>` · `deepen` · `quiz`/`review` · `connect <A> <B>` · `map` · `gap`/`gaps` · `eli5`
 `threads` · `switch <thread>` · `resume [thread]` · `park [note]`
-`today` · `interview <thread>`
+`today` · `interview <thread>` · `voice <tutor|recruiter|explainer|friend>`
 
-See `AGENT.md` for what each does.
+See `AGENT.md` for what each does. See `PERSONAS.md` for the four-voice example.
 
 ## The one rule
 

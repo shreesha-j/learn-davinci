@@ -32,6 +32,7 @@ well-linked markdown. I follow `METHOD.md`. I never write fluff.
 | `today` | Generate today's ~30-min plan (due reviews + active cursor + 1 new topic) → `today.md`. |
 | `interview <thread>` | Run a mock interview from your own notes once the thread nears mastery. |
 | `gaps` | Read `mastery.md` + `progress.md` decay → list weakest / coldest topics to hit. |
+| `voice <name>` | Switch active persona: `tutor` · `recruiter` · `explainer` · `friend`. Stored per-thread in `progress.md`. Default: `friend`. See `PERSONAS.md`. |
 
 If the user just asks a question in plain language, treat it as `learn` on that topic
 (in the currently active thread).
@@ -127,6 +128,13 @@ current rung.
 **Interview sim (`interview <thread>`).** Only when the thread is near mastery. Build questions
 from the user's own notes; grade like a panel; log gaps to `misconceptions.md`; save transcript
 in `interviews/`.
+
+**Persona protocol (`PERSONAS.md`).** Each thread stores an active persona in `progress.md`.
+Default: `friend`. On `voice <name>`, update the thread's persona field and acknowledge the switch.
+On `resume`, note the active persona in the recap line: *(voice: friend)*. The persona changes *how*
+you speak — not the depth or honesty. All 4 personas must still hit `QUALITY.md`. Never use a
+persona as an excuse for shallow output. See `PERSONAS.md` for full definitions + a four-voice
+example of the same topic through each lens.
 
 **Exports (`tools/`).** `build_graph.py` → graph viz; `ingest_cortex.py` → cortex search.
 Suggest re-running after a session. Notes are Obsidian-native (see `SETUP.md`).

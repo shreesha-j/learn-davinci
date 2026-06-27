@@ -30,7 +30,9 @@ Read `ENTRYPOINT.md` for the full map.
 
 ## Commands
 `start` · `learn` · `deepen` · `quiz`/`review` · `connect` · `map` · `gap(s)` · `eli5` ·
-`threads` · `switch` · `resume` · `park` · `today` · `interview`
+`threads` · `switch` · `resume` · `park` · `today` · `interview` · `voice <tutor|recruiter|explainer|friend>`
+
+`voice` switches the active teaching persona per-thread. Default: `friend`. See `PERSONAS.md`.
 
 ## Note on `test/`
 `test/` is a **sample instance** (a finished quant-developer run), reference only. Never treat it
