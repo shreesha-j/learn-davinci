@@ -1,47 +1,37 @@
 # Progress — Parallel Learning State
 
-## ▶ Active thread: `system-design`
+Save-state per thread. Run several subjects at once; hop freely.
+`resume <thread>` recaps where you stopped. `threads` = this dashboard. `switch` changes active.
+`voice <name>` sets persona (tutor · recruiter · explainer · friend).
+`calibrate` scores confidence × accuracy per thread.
 
----
+## ▶ Active thread: _(none yet — run `start`)_
 
 ## Threads
+_(none — onboarding seeds your first threads)_
 
-### 🟢 system-design  *(new thread)* — last touched 2026-07-04
-- **Cursor:** [[solid-principles]] written (SOLID applied to trading system, 5 principles with violations + fixes). Not yet quizzed.
-- **Style:** Direct Path — straight to HLD/LLD, basics 💡 inline. No prerequisite chains.
-- **Path:** [[system-design-direct]] ✅ → [[solid-principles]] 🔥 → [[sd-patterns-toolkit]] 📝 → [[design-url-shortener]] 📝 → [[design-chat-system]] 📝 → [[design-distributed-database]] 📝 → [[design-rate-limiter]] 📝 → [[mock-interview-prep]] 📝
-- **Progress:** 2/8 topics written · see `system-design/roadmap.md`
-- **▶ Resume hook:** `review` both due topics (system-design-direct due tomorrow, solid-principles due tomorrow) → then extract reusable patterns (sd-patterns-toolkit).
-
-### 🟡 quant-dev  *(main goal)* — last touched 2026-06-30
-- **Cursor:** `quant-developer-path` → `cs-fundamentals-for-quant`
-- **Path:** [[quant-developer-path]] → [[cs-fundamentals-for-quant]] → [[market-microstructure]] → [[backtesting-basics]]
-- **Progress:** quant-dev folder created, roadmap seeded, first topics written
-- **▶ Resume hook:** read `quant-dev/topics/quant-developer-path.md` → then dive into CS fundamentals
-
-### ⚪ operating-systems — not started
-- Planned thread for later (OS internals = spine of low-latency Track B)
-
----
+Thread format when populated:
+```
+### <thread-name>
+- cursor: <topic currently on>
+- next: <what comes next on the path>
+- persona: friend
+- calibration_score: — (ideal: 1.0 · >1.0=overconfident · <1.0=underconfident)
+- worked_example_tier: full | partial | problem-only | struggle-first
+- enemy: <target if set, else none>
+- ▶ Resume hook: <1-line where-we-stopped + next step>
+- Last touched: <date>
+```
 
 ## Cross-thread links
-
-- [[system-design-direct]] ↔ [[market-microstructure]] — *order book = a real-time system-design problem.*
-- [[system-design-direct]] ↔ [[cs-fundamentals-for-quant]] — *data structures are the engine's guts.*
-- [[system-design-direct]] ↔ [[quant-developer-path]] — *SD bridges both threads.*
-
----
+_(appears when threads share a concept)_
 
 ## Streak / decay heatmap
 🔥 active · 🟢 warm (≤3d) · 🟡 cooling (≤7d) · 🔵 cold (>7d) · ⚪ never.
 
-| Thread | Last touched | Heat | Day streak |
-|--------|--------------|------|------------|
-| system-design | 2026-07-04 | 🔥 | 1 |
-| quant-dev | 2026-06-30 | 🟡 | 1 |
-| operating-systems | — | ⚪ | 0 |
+| Thread | Last touched | Heat | Day streak | Calibration |
+|--------|--------------|------|------------|-------------|
+| — | — | ⚪ | 0 | — |
 
 ## Session log  *(newest first)*
-- **2026-07-04** · `system-design` · Wrote [[solid-principles]]: SOLID applied to the trading system (SRP/OCP/LSP/ISP/DIP), each with concrete violation + fix. Bridges to patterns toolkit and CS fundamentals. Roadmap updated (2/8 topics).
-- **2026-07-04** · `system-design` · New thread started. Wrote [[system-design-direct]]: HLD+LLD of a real-time trading system, every basic 💡 inline. Thread roadmap seeded. Bridges into quant-dev.
-- **2026-06-30** · `quant-dev` · Created quant-dev folder, roadmap, first topics (quant-developer-path, cs-fundamentals-for-quant), backtester project plan. Engine initialized.
+_(empty)_
