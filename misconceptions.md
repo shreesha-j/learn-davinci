@@ -1,18 +1,24 @@
-# Misconception Log
+# Misconceptions — Wrong Model Log
 
-Wrong mental models you've actually shown — so the engine resurfaces and corrects *your* gaps.
-Each gets re-asked on a tightened schedule until cleared.
+Every wrong answer → logged here with root cause, not just surface correction.
+`aar` after sessions synthesizes new entries. Re-tested until 2 correct in a row → archived.
 
-| Date | Topic | Your wrong model | Correct model | Status | Re-test on |
-|------|-------|------------------|---------------|--------|-----------|
-| — | — | — | — | — | — |
+## PRIORITY-RED (confidence ≥70 + wrong — most dangerous)
+These feel fixed. They return. Nuclear re-test schedule: same session + 1d + 3d.
 
-_(empty — fills automatically when you miss a quiz question)_
+| Topic | Wrong model | Confidence at error | Root cause | Fix | Status |
+|-------|-------------|---------------------|------------|-----|--------|
+| _(none yet)_ | | | | | |
 
-## How it works
-1. Wrong answer → log the *specific* misunderstanding here.
-2. It re-enters `reviews.md` on 1d, regardless of the topic's rung.
-3. Cleared after 2 correct in a row → archived below.
+## Active misconceptions
 
-## Archived (cleared)
+| Topic | Wrong model | Confidence | Fix | Due re-test | Streak |
+|-------|-------------|------------|-----|-------------|--------|
+| _(none yet)_ | | | | | |
+
+## Archived (2 correct in a row)
 _(none yet)_
+
+---
+*On `steelman`: user argues FOR their wrong model first. Genuine belief update, not surface correction.*
+*On `aar`: agent audits session for new wrong models even if user didn't flag them.*

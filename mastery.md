@@ -1,12 +1,22 @@
-# Mastery Dashboard
+# Mastery — Topic Strength Tracker
 
-Per-topic strength, from quiz performance. Updated after every `quiz`/`review`.
-`gaps` reads this to surface weak spots. A topic must hit **●●●○○** before it counts as solid.
+Updated after every quiz/review. Drives worked-example depth (expertise reversal).
 
-| Topic | Mastery | Pass rate | Last quizzed | Status |
-|-------|---------|-----------|--------------|--------|
-| — | ○○○○○ | — | never | — |
+## Calibration scores per thread
+*(ideal = 1.0 · >1.0 = overconfident · <1.0 = underconfident)*
 
-## Scale
-**●●●●●** mastered (≥90% over 3+ sessions) · **●●●○○** solid · **●○○○○** shaky · **○○○○○** untested.
-Mastery decays one bar if a topic sits unreviewed too long.
+| Thread | Calibration score | Trend | Action |
+|--------|------------------|-------|--------|
+| _(none yet)_ | — | — | — |
+
+## Topic mastery
+
+Bars: ○○○○○ untested → ●●●●● mastered (≥90% over 3+ sessions)
+Worked-example tier: ○○○○○/●○○○○=full · ●●○○○=partial · ●●●○○=problem-only · ●●●●○+=struggle-first
+
+| Topic | Thread | Mastery | WE tier | Calibration | Last quiz | Decay forecast |
+|-------|--------|---------|---------|-------------|-----------|----------------|
+| _(empty — grows as you learn)_ | | ○○○○○ | full | — | — | — |
+
+*Decay forecast: date when topic drops below recall threshold based on stability × last-reviewed.*
+*Adjacent Possible: topics unlocked when this reaches ●●●○○ are noted in `index.md`.*

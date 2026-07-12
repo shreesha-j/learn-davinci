@@ -1,7 +1,7 @@
 # Profile — <your name>
 
-Honest life-state. Drives the whole plan. Fill it via **`start`**.
-🔒 = sensitive, stays local. `ASK` = the engine still needs it.
+Honest life-state. Drives the whole plan. Fill via `start`.
+🔒 = sensitive, stays local. `ASK` = engine still needs it.
 
 ## North-star
 - **Goal:** <what you want to become / achieve>
@@ -28,8 +28,12 @@ Honest life-state. Drives the whole plan. Fill it via **`start`**.
 ## Non-negotiables
 - <what the plan must not cost: health, family, values>
 
-## Learning style  *(optional)*
+## Learning style
 - <read / watch / build-first / discuss>
+
+## Analogy domains  *(for personalized metaphors)*
+- <domains you know deeply: sports, cooking, music, chess, military, medicine, art, etc.>
+- *Agent draws ALL cross-domain analogies from these domains only.*
 
 ---
 *Empty template. Run `start` and the engine fills this, then re-flows `roadmap.md` from it.*

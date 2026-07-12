@@ -1,46 +1,50 @@
-# <Topic Title>
-
-> One-sentence definition. The whole thing in a breath.
-
-**Slug:** `<slug>` · **Cluster:** `<domain>` · **Difficulty:** ◐◐◐○○ · **Mastery:** ○○○○○
-**Prereqs:** [[topic]] (or none) · **Threads:** `<thread(s)>`
-**Asked:** <YYYY-MM-DD> · **Updated:** <YYYY-MM-DD>
-
+---
+topic: <name>
+thread: <thread-name>
+created: <date>
+tags: [declarative|procedural]
+mastery: ○○○○○
+stability: 1
+difficulty: 0.3
+sources: []
 ---
 
-## Core  *(Feynman — plain words)*
+# <Topic Name>
 
-The simplest true explanation. No jargon. A smart 12-year-old should follow it.
+> **Curiosity gap:** *(agent poses this before teaching)* Here's what you won't be able to answer until the end: [one hard, concrete question that becomes answerable after this topic].
 
-## Key concepts  *(atomic)*
+## Feynman Core *(plain language, no jargon)*
+<explain it to a 12-year-old — define every term on first use>
 
-- **Term** — definition in one line.
-- **Term** — definition in one line.
+## Minimum Viable Explanation *(20% that gets you 80% of the use)*
+<1 paragraph: the least someone needs to know to be effective with this>
 
-## Deeper  *(mechanism)*
+## The Real Version *(precise, technical)*
+<full treatment — HLD → LLD → mechanics → tradeoffs>
 
-How/why it actually works. Read after Core is solid.
+## Analogies
+*(drawn from user's `analogy_domains` in profile)*
+<cross-domain analogy from a familiar field → what maps to what → where it breaks>
 
-## Analogies  *(Sensazione — make it vivid)*
+## Connections
+- → `[[topic]]` — *reason this connects*
 
-- It's like ____ : because ____.
+## Vicarious Failure *(experts who got this wrong first)*
+- **<Name>**: believed <wrong model> until <what changed it>
+*(Normalizes struggle + makes the correction memorable via hypercorrection effect)*
 
-## Connections  *(Connessione — mandatory)*
+## Recall *(answers under fold)*
 
-- [[other-topic]] — *why they connect.*
-- [[bridge-note]] — *what crossing them reveals.*
+<details><summary>Q1 [Remember]</summary>Answer</details>
+<details><summary>Q2 [Understand]</summary>Answer</details>
+<details><summary>Q3 [Apply]</summary>Answer</details>
+<details><summary>Q4 [Analyze]</summary>Answer</details>
+<details><summary>Q5 [Evaluate]</summary>Answer</details>
 
-## Recall  *(active retrieval — Bloom-tagged)*
+## Sfumato *(what's uncertain, debated, or unknown)*
+-
 
-1. *(Remember)* Q? <details><summary>answer</summary>…</details>
-2. *(Understand)* Q? <details><summary>answer</summary>…</details>
-3. *(Apply)* Q? <details><summary>answer</summary>…</details>
-4. *(Analyze/Evaluate/Create)* Q? <details><summary>answer</summary>…</details>
+> **Curiosity gap answer:** *(return here after studying)* <the answer to the opening question>
 
-## Sfumato  *(what's unsettled)*
-
-- Open question / debate / unknown.
-
-## Sources
-
-- [title](url)
+---
+*Next review: <date> · Stability: 1d · Adjacent unlocks: check `index.md`*
