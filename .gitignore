@@ -7,3 +7,8 @@ learn_davinci.txt
 
 # plaintext profile with PII — stays local, only the .age ciphertext is pushed
 test/profile/me.md
+
+# session exports + misc
+learn_davinci*.txt
+klaT.json
+.t
